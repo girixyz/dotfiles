@@ -37,7 +37,7 @@ border_width = 3
 outer_border_width = 0
 
 [colors.border]
-focused = "#ffb09c"
+focused = "#88e788"
 unfocused = "#1e2030FF"
 
 # ==============================================================================
